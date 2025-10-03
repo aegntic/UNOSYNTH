@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAD-P - Meta-Agent Demo Producer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-gray-200 font-['Inter'] antialiased">
+
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-24">
+        <header class="text-center mb-16">
+            <h1 class="text-4xl md:text-6xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-br from-white to-gray-400">MAD-P</h1>
+            <p class="mt-4 text-lg md:text-xl text-gray-400 max-w-2xl mx-auto">Meta-Agent Demo Producer - Automated Studio-Quality Demo Creation</p>
+        </header>
+        
+        <main id="dashboard" class="glass-morphism p-6 sm:p-8 rounded-3xl">
+            <h2 class="text-2xl font-semibold mb-8 text-white flex items-center">
+                <i data-lucide="layout-dashboard" class="w-6 h-6 mr-3 text-gray-400"></i>
+                Demo Production Dashboard
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 mb-8">
+                <div id="analyze-card" class="control-card">
+                    <h3 class="flex items-center text-lg font-semibold text-white mb-2">
+                        <i data-lucide="scan-line" class="w-5 h-5 mr-3"></i>
+                        Project Analysis
+                    </h3>
+                    <p class="text-gray-400 mb-4 text-sm">Scan and analyze your project for key features.</p>
+                    <button id="analyze-btn" class="control-button">Analyze</button>
+                </div>
+                
+                <div id="test-card" class="control-card">
+                    <h3 class="flex items-center text-lg font-semibold text-white mb-2">
+                        <i data-lucide="test-tube-2" class="w-5 h-5 mr-3"></i>
+                        Auto Testing
+                    </h3>
+                    <p class="text-gray-400 mb-4 text-sm">Run comprehensive system validation tests.</p>
+                    <button id="test-btn" class="control-button">Run Tests</button>
+                </div>
+                
+                <div id="record-card" class="control-card">
+                    <h3 class="flex items-center text-lg font-semibold text-white mb-2">
+                        <i data-lucide="clapperboard" class="w-5 h-5 mr-3"></i>
+                        Demo Recording
+                    </h3>
+                    <p class="text-gray-400 mb-4 text-sm">Capture live system interactions.</p>
+                    <button id="record-btn" class="control-button">Record</button>
+                </div>
+                
+                <div id="produce-card" class="control-card">
+                    <h3 class="flex items-center text-lg font-semibold text-white mb-2">
+                        <i data-lucide="film" class="w-5 h-5 mr-3"></i>
+                        Video Production
+                    </h3>
+                    <p class="text-gray-400 mb-4 text-sm">Generate studio-quality video output.</p>
+                    <button id="produce-btn" class="control-button">Produce</button>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-2 glass-morphism-inner p-6 rounded-2xl">
+                    <h3 class="text-lg font-semibold text-white mb-6 flex items-center">
+                        <i data-lucide="sparkles" class="w-5 h-5 mr-3 text-gray-400"></i>
+                        MAD-P Features
+                    </h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="feature-card">
+                            <i data-lucide="bot" class="w-7 h-7 mb-3"></i>
+                            <h4 class="font-semibold text-white">Auto-Analysis</h4>
+                            <p class="text-xs text-gray-400">Intelligent project scanning</p>
+                        </div>
+                        <div class="feature-card">
+                            <i data-lucide="box-select" class="w-7 h-7 mb-3"></i>
+                            <h4 class="font-semibold text-white">Remotion 3D</h4>
+                            <p class="text-xs text-gray-400">Professional animations</p>
+                        </div>
+                        <div class="feature-card">
+                            <i data-lucide="layers" class="w-7 h-7 mb-3"></i>
+                            <h4 class="font-semibold text-white">Multi-Format</h4>
+                            <p class="text-xs text-gray-400">Competition & social ready</p>
+                        </div>
+                        <div class="feature-card">
+                            <i data-lucide="mouse-pointer-click" class="w-7 h-7 mb-3"></i>
+                            <h4 class="font-semibold text-white">One-Click</h4>
+                            <p class="text-xs text-gray-400">Automated production</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-morphism-inner p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
+                            <i data-lucide="terminal" class="w-5 h-5 mr-3 text-gray-400"></i>
+                            Production Status
+                        </h3>
+                        <div id="status" class="flex items-center transition-all duration-300">
+                            <div id="status-dot" class="status-dot status-ready"></div>
+                            <span id="status-text" class="text-gray-300">Ready to create your demo</span>
+                        </div>
+                    </div>
+                    <button id="pipeline-btn" class="pipeline-button">
+                        <i data-lucide="play" class="w-5 h-5 mr-2"></i>
+                        Run Complete Pipeline
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="text-center mt-16 text-gray-600 text-sm">
+            <p>&copy; 2025 MAD-P. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

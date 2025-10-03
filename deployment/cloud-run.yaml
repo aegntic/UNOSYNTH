@@ -1,0 +1,43 @@
+# Google Cloud Run deployment configuration for Universal Knowledge Synthesizer
+
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: universal-knowledge-synthesizer
+  labels:
+    app: universal-knowledge
+spec:
+  template:
+    metadata:
+      labels:
+        app: universal-knowledge
+  spec:
+    containers:
+    - image: gcr.io/your-project/universal-knowledge-synthesizer:latest
+  ports:
+  - containerPort: 8000
+  env:
+  - name: ELASTIC_HOST
+    value: "your-elastic-host:9200"
+    - name: GOOGLE_APPLICATION_CREDENTIALS
+    value: /app/credentials.json
+  resources:
+    limits:
+      memory: 2Gi
+      cpu: 1000m
+
+# Environment variables for production
+env:
+  - name: PROJECT_ID
+    value: your-project-id
+  - name: REGION
+    value: us-central1
+  
+# Service account for accessing Google Cloud services
+serviceAccountName: universal-knowledge-sa
+
+# Autoscaling configuration
+autoscaling:
+  minScale: 1
+  maxScale: 10
+  targetCPUUtilization: 80

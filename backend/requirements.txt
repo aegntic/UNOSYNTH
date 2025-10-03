@@ -1,0 +1,12 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+websockets==12.0
+pydantic==2.5.0
+python-dotenv==1.0.0
+requests==2.31.0
+asyncio==3.4.3
+subprocess.run==1.0.0
+os==1.0.0
+json==2.0.9
+pathlib==1.0.1
