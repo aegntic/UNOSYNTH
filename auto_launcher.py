@@ -63,6 +63,9 @@ class AutoLauncher:
                     ["python", "main.py"],
                     cwd=self.project_path
                 )
+            except Exception:
+                return False
+            
             return True
         
         return False
@@ -79,6 +82,9 @@ class AutoLauncher:
             subprocess.run(
                     ["curl", "-f", "http://localhost:8000/health"]
         )
+        except Exception:
+            pass
+        
         return "/tmp/demo_recording.mp4"
     
     def generate_highlights(self) -> List[str]:

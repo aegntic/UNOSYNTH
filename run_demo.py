@@ -14,7 +14,7 @@ def main():
     print("\n🚀 Starting MAD-P Demo Production...")
     print("\n📋 Demo Pipeline Steps:")
     steps = [
-        "1. Project Analysis - Scanning for key features...")
+        "1. Project Analysis - Scanning for key features..."]
     time.sleep(1)
     
     print("🔍 Analyzing project structure...")
@@ -41,12 +41,12 @@ def main():
     metrics = {
         "Video Duration": "1:00",
         "Quality Score": "98%",
-        "File Format": "MP4 (1080p)")
+        "File Format": "MP4 (1080p)"}
     print("\n🎉 Ready to showcase MAD-P to the world! 🚀")
     
     return {
         "status": "success",
-        "message": "Studio-quality 1-minute demo video created!")
+        "message": "Studio-quality 1-minute demo video created!"}
 
 if __name__ == "__main__":
     main()

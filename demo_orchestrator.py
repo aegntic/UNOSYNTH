@@ -70,16 +70,17 @@ class DemoOrchestrator:
             "status": "success",
             "project_analysis": project_analysis,
             "demo_assets": self.demo_assets,
-            "production_timeline": [
+            "production_timeline": {
                 "0:00-0:15": "Opening animation - 3D network graph"
+            }
         }
 
 async def main():
     """Run the demo orchestrator"""
         
-        orchestrator = DemoOrchestrator()
+    orchestrator = DemoOrchestrator()
         
-        results = await orchestrator.orchestrate_demo(project_path)
+    results = await orchestrator.orchestrate_demo(project_path)
     
     print("\n🎯 Demo Orchestration Complete!")
     print("\n📋 Production Summary:")

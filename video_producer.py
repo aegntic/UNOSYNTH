@@ -38,8 +38,8 @@ const UniversalKnowledgeSynthesizer = () => {{
       <ambientLight intensity={{0.5}} />
       <pointLight position={{[10, 10, 10]}} />
       
-      {/* Animated knowledge nodes */}
-      {features.map((feature, index) => (
+      {{/* Animated knowledge nodes */}}
+      {{features.map((feature, index) => (
         <mesh 
           key={{{index}}}
           position={{
@@ -52,9 +52,9 @@ const UniversalKnowledgeSynthesizer = () => {{
           <sphereGeometry args={{[0.5, 16, 16]}} />
           <meshStandardMaterial color={{"#ff6b6b"}} />
         </mesh>
-      ))}
+      ))}}
       
-      {/* Data flow connections */}
+      {{/* Data flow connections */}}
       <mesh scale={{[dataFlowScale, dataFlowScale, dataFlowScale]}}>
         <torusGeometry args={{[2, 0.1, 16, 100]}} />
         <meshStandardMaterial color={{"#4ecdc4"}} />
@@ -142,7 +142,7 @@ NARRATOR: See the system in action as it:
         
         return {
             "status": "success",
-            "message": "Studio-quality video produced successfully!")
+            "message": "Studio-quality video produced successfully!"}
         
         return {
             "video_path": "demo_video_final.mp4"
@@ -169,7 +169,7 @@ if __name__ == "__main__":
     
     print("🎬 Video Production Engine - READY!")
     print("\n🎯 What This Creates:")
-    print("• 3D animated network graphs"
+    print("• 3D animated network graphs")
     print("• Professional narration")
     print("• Studio-quality video output")
     print("• Multi-platform optimized content")

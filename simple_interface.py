@@ -24,7 +24,7 @@ print()
 
 # Simulate the demo production process
 steps = [
-    ("🔍 Project Analysis", "Automatically scans and identifies project capabilities")
+    ("🔍 Project Analysis", "Automatically scans and identifies project capabilities")]
 print("• Auto-testing and validation")
 print("• Professional video editing and effects")
 
@@ -41,7 +41,7 @@ print("   - Key features detected:")
 features = [
     "Universal Data Connector Framework (Fivetran SDK)",
     "Hybrid Knowledge Graph (Elastic + Vector Search)",
-    "Multi-Agent Orchestrator (Vertex AI)")
+    "Multi-Agent Orchestrator (Vertex AI)"]
 print("   - Multi-agent collaboration")
 print("   - Real-time knowledge synthesis")
 

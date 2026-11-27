@@ -63,7 +63,7 @@ Provide a comprehensive analysis:"""
             "findings": [
                 "Climate change is primarily driven by CO2 emissions",
                 "Renewable energy adoption is accelerating globally"
-            },
+            ],
             "knowledge_gaps": [
                 "Long-term impacts of geoengineering solutions",
                 "Regional economic impacts of climate policies"
@@ -87,7 +87,7 @@ Provide a comprehensive analysis:"""
                 "connections": [
                     "Climate change impacts correlate with economic development levels",
                 "Renewable energy adoption shows positive feedback loops"
-            },
+            ],
             "insights": [
                 "Interdisciplinary approaches show highest success rates",
                 "Policy interventions must address both mitigation and adaptation"
@@ -96,6 +96,7 @@ Provide a comprehensive analysis:"""
                     "Developing nations adopting renewable energy faster than expected",
                 "Technological innovation accelerating faster than policy adaptation"
             ]
+        }
         }
         
         return synthesis_result
@@ -110,6 +111,7 @@ Provide a comprehensive analysis:"""
                 "sources_checked": 15,
                 "contradictions_resolved": 3,
                 "confidence_improvement": 0.12
+        }
         }
         
         return validation_result
@@ -127,7 +129,6 @@ Provide a comprehensive analysis:"""
                 ],
                 "feasibility_assessment": "high",
                 "potential_impact": "global"
-            }
         }
         
         return innovation_result
@@ -200,7 +201,7 @@ async def main():
     orchestrator.register_agent(AgentRole.RESEARCHER, ["information_retrieval", "gap_analysis", "research_planning"])
     
     # Solve a complex problem
-    problem = "How can we accelerate the transition to renewable energy while ensuring economic stability?")
+    problem = "How can we accelerate the transition to renewable energy while ensuring economic stability?"
     
     solution = await orchestrator.solve_complex_problem(problem)
     

@@ -22,7 +22,7 @@ async def demonstrate_capabilities():
     
     # Simulate data ingestion from multiple sources
     data_sources = [
-        {"name": "Research Papers", "type": "academic", "records": "2M+"})
+        {"name": "Research Papers", "type": "academic", "records": "2M+"}]
     print("• News Articles: Global coverage")
     print("• Scientific Databases: PubMed, ArXiv")
     print("• Government Reports: Policy documents")
@@ -64,7 +64,7 @@ async def demonstrate_capabilities():
     sample_solution = {
         "problem": "Accelerate renewable energy adoption",
         "synthesized_insights": [
-            "Solar panel efficiency increased by 23% in 2024")
+            "Solar panel efficiency increased by 23% in 2024"]}
     print("• Cross-pollination of ideas from different domains")
     
     return {
@@ -74,6 +74,7 @@ async def demonstrate_capabilities():
             "Hybrid Search",
             "AI Agent Collaboration",
             "Real-time Pattern Discovery"
+        ]
     }
 
 

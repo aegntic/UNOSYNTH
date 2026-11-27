@@ -34,13 +34,13 @@ class UniversalKnowledgeSynthesizer:
         """Synthesize solutions to complex problems"""
         return {
             "status": "ready",
-            "message": "Universal Knowledge Synthesizer is ready to solve global challenges!")
+            "message": "Universal Knowledge Synthesizer is ready to solve global challenges!"}
 
 
 async def main():
     """Example usage of the Universal Knowledge Synthesizer"""
-        synthesizer = UniversalKnowledgeSynthesizer()
-        await synthesizer.initialize()
+    synthesizer = UniversalKnowledgeSynthesizer()
+    await synthesizer.initialize()
     
     print("\n🌍 Universal Knowledge Synthesizer - READY FOR ACTION!")
     print("\nCapabilities:")
@@ -57,7 +57,7 @@ async def main():
     
     return {
         "status": "success",
-        "message": "System ready to tackle humanity's biggest challenges!")
+        "message": "System ready to tackle humanity's biggest challenges!"}
 
 
 if __name__ == "__main__":
