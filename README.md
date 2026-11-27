@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover-16x9.jpg" alt="UNOSYNTH — Universal Knowledge Synthesizer - AI system that automatically discovers, ingests" width="100%" />
+</p>
+
 # Universal Knowledge Synthesizer 🧠
 
 > *"The system that thinks across domains to solve humanity's biggest challenges"*
